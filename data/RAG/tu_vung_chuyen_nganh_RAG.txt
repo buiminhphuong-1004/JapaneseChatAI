@@ -1,0 +1,491 @@
+=== TỪ VỰNG 1 ===
+
+Từ vựng: しゅうやく
+
+Cách đọc: shuuyaku
+
+Nghĩa: Tóm lại, tổng hợp, thống nhất ý kiến
+
+
+
+=== TỪ VỰNG 2 ===
+
+Từ vựng: してき
+
+Cách đọc: shiteki
+
+Nghĩa: Chỉ ra (lỗi, vấn đề)
+
+
+
+=== TỪ VỰNG 3 ===
+
+Từ vựng: みつもり
+
+Cách đọc: mitsumori
+
+Nghĩa: Báo giá, ước tính (thời gian, chi phí)
+
+
+
+=== TỪ VỰNG 4 ===
+
+Từ vựng: せいやく
+
+Cách đọc: seiyaku
+
+Nghĩa: Giới hạn, ràng buộc (constraint)
+
+
+
+=== TỪ VỰNG 5 ===
+
+Từ vựng: アサイン
+
+Cách đọc: asain
+
+Nghĩa: Chỉ định, gán công việc (assign)
+
+
+
+=== TỪ VỰNG 6 ===
+
+Từ vựng: しんちょく
+
+Cách đọc: shinchoku
+
+Nghĩa: Tiến độ công việc
+
+
+
+=== TỪ VỰNG 7 ===
+
+Từ vựng: ふぐあい / バグ
+
+Cách đọc: fuguai / bagu
+
+Nghĩa: Lỗi phần mềm, sự cố (bug)
+
+
+
+=== TỪ VỰNG 8 ===
+
+Từ vựng: とりあつかい
+
+Cách đọc: toriatsukai
+
+Nghĩa: Cách sử dụng, xử lý
+
+
+
+=== TỪ VỰNG 9 ===
+
+Từ vựng: きどくにする
+
+Cách đọc: kidoku ni suru
+
+Nghĩa: Đánh dấu đã đọc (mark as read)
+
+
+
+=== TỪ VỰNG 10 ===
+
+Từ vựng: ちえん
+
+Cách đọc: chien
+
+Nghĩa: Trì hoãn, trễ tiến độ (delay)
+
+
+
+=== TỪ VỰNG 11 ===
+
+Từ vựng: さいよみこみする
+
+Cách đọc: saiyomikomi suru
+
+Nghĩa: Tải lại trang (reload)
+
+
+
+=== TỪ VỰNG 12 ===
+
+Từ vựng: そうしょう
+
+Cách đọc: soushou
+
+Nghĩa: Tên gọi chung
+
+
+
+=== TỪ VỰNG 13 ===
+
+Từ vựng: すうち
+
+Cách đọc: suuchi
+
+Nghĩa: Giá trị số, số liệu (numerical value)
+
+
+
+=== TỪ VỰNG 14 ===
+
+Từ vựng: エフティーピー ホスト
+
+Cách đọc: efutiipii hosuto
+
+Nghĩa: Máy chủ truyền tải tệp (FTP host)
+
+
+
+=== TỪ VỰNG 15 ===
+
+Từ vựng: じゅりょう
+
+Cách đọc: juryou
+
+Nghĩa: Tiếp nhận, nhận được
+
+
+
+=== TỪ VỰNG 16 ===
+
+Từ vựng: たんいっぎょうテキスト
+
+Cách đọc: tan'igyou tekisuto
+
+Nghĩa: Văn bản dòng đơn (single line text)
+
+
+
+=== TỪ VỰNG 17 ===
+
+Từ vựng: きひょう
+
+Cách đọc: kihyou
+
+Nghĩa: Tạo ticket, ghi nhận lỗi/tác vụ (log, post)
+
+
+
+=== TỪ VỰNG 18 ===
+
+Từ vựng: じょうちょうか
+
+Cách đọc: jouchouka
+
+Nghĩa: Dự phòng, nhân bản hệ thống để tránh sập (redundancy)
+
+
+
+=== TỪ VỰNG 19 ===
+
+Từ vựng: アクセスしゅうしょくし
+
+Cách đọc: akusesu shuushokushi
+
+Nghĩa: Từ khóa phạm vi truy cập trong lập trình (access modifier)
+
+
+
+=== TỪ VỰNG 20 ===
+
+Từ vựng: じっし
+
+Cách đọc: jisshi
+
+Nghĩa: Thực hiện, triển khai
+
+
+
+=== TỪ VỰNG 21 ===
+
+Từ vựng: ていれい
+
+Cách đọc: teirei
+
+Nghĩa: Định kỳ
+
+
+
+=== TỪ VỰNG 22 ===
+
+Từ vựng: くうらん
+
+Cách đọc: kuuran
+
+Nghĩa: Ô trống, khoảng trống
+
+
+
+=== TỪ VỰNG 23 ===
+
+Từ vựng: パッケージ
+
+Cách đọc: pakkeeji
+
+Nghĩa: Gói phần mềm (package)
+
+
+
+=== TỪ VỰNG 24 ===
+
+Từ vựng: カスタマイズ
+
+Cách đọc: kasutamaizu
+
+Nghĩa: Tùy chỉnh (customize)
+
+
+
+=== TỪ VỰNG 25 ===
+
+Từ vựng: よみとりせんよう
+
+Cách đọc: yomitori sen'you
+
+Nghĩa: Chỉ đọc, không được chỉnh sửa (read only)
+
+
+
+=== TỪ VỰNG 26 ===
+
+Từ vựng: きさい / きじゅつ
+
+Cách đọc: kisai / kijutsu
+
+Nghĩa: Ghi chép, mô tả (trong tài liệu/code)
+
+
+
+=== TỪ VỰNG 27 ===
+
+Từ vựng: かそうつうか
+
+Cách đọc: kasou tsuuka
+
+Nghĩa: Tiền ảo, tiền điện tử (cryptocurrency)
+
+
+
+=== TỪ VỰNG 28 ===
+
+Từ vựng: システム
+
+Cách đọc: shisutemu
+
+Nghĩa: Hệ thống (system)
+
+
+
+=== TỪ VỰNG 29 ===
+
+Từ vựng: げんこう
+
+Cách đọc: genkou
+
+Nghĩa: Bản thảo, nội dung mẫu (manuscript/template)
+
+
+
+=== TỪ VỰNG 30 ===
+
+Từ vựng: どうにゅう
+
+Cách đọc: dounyuu
+
+Nghĩa: Đưa vào áp dụng, cài đặt hệ thống mới
+
+
+
+=== TỪ VỰNG 31 ===
+
+Từ vựng: クライアント
+
+Cách đọc: kuraianto
+
+Nghĩa: Khách hàng, máy khách (client)
+
+
+
+=== TỪ VỰNG 32 ===
+
+Từ vựng: じっそうちゅうのがめん
+
+Cách đọc: jissouchuu no gamen
+
+Nghĩa: Màn hình đang trong quá trình lập trình/thực hiện
+
+
+
+=== TỪ VỰNG 33 ===
+
+Từ vựng: じっそうよていのがめん
+
+Cách đọc: jissou yotei no gamen
+
+Nghĩa: Màn hình dự kiến sẽ lập trình/thực hiện
+
+
+
+=== TỪ VỰNG 34 ===
+
+Từ vựng: オンスケ
+
+Cách đọc: onsuke
+
+Nghĩa: Đúng tiến độ, theo đúng lịch trình (on schedule)
+
+
+
+=== TỪ VỰNG 35 ===
+
+Từ vựng: スピーキング
+
+Cách đọc: supiikingu
+
+Nghĩa: Kỹ năng nói (speaking)
+
+
+
+=== TỪ VỰNG 36 ===
+
+Từ vựng: メンテナンス / ほしゅ
+
+Cách đọc: mentenansu / hoshu
+
+Nghĩa: Bảo trì, bảo dưỡng hệ thống (maintenance)
+
+
+
+=== TỪ VỰNG 37 ===
+
+Từ vựng: ビュー / ビューア
+
+Cách đọc: byuu / byuua
+
+Nghĩa: Giao diện hiển thị / Trình xem (view / viewer)
+
+
+
+=== TỪ VỰNG 38 ===
+
+Từ vựng: はん
+
+Cách đọc: han
+
+Nghĩa: Phiên bản (version/edition)
+
+
+
+=== TỪ VỰNG 39 ===
+
+Từ vựng: さくせい
+
+Cách đọc: sakusei
+
+Nghĩa: Tạo mới, soạn thảo (create)
+
+
+
+=== TỪ VỰNG 40 ===
+
+Từ vựng: ボタン
+
+Cách đọc: botan
+
+Nghĩa: Nút bấm (button)
+
+
+
+=== TỪ VỰNG 41 ===
+
+Từ vựng: しちょうそん
+
+Cách đọc: shichouson
+
+Nghĩa: Chính quyền địa phương (thành phố, thị trấn, làng)
+
+
+
+=== TỪ VỰNG 42 ===
+
+Từ vựng: きそん
+
+Cách đọc: kison
+
+Nghĩa: Đã tồn tại sẵn, hiện có (existing)
+
+
+
+=== TỪ VỰNG 43 ===
+
+Từ vựng: リリース
+
+Cách đọc: ririisu
+
+Nghĩa: Phát hành, đưa sản phẩm ra thực tế (release)
+
+
+
+=== TỪ VỰNG 44 ===
+
+Từ vựng: さぎょう
+
+Cách đọc: sagyou
+
+Nghĩa: Công việc, thao tác làm việc
+
+
+
+=== TỪ VỰNG 45 ===
+
+Từ vựng: こうこく
+
+Cách đọc: koukoku
+
+Nghĩa: Quảng cáo
+
+
+
+=== TỪ VỰNG 46 ===
+
+Từ vựng: そくてい
+
+Cách đọc: sokutei
+
+Nghĩa: Đo lường, đo đạc
+
+
+
+=== TỪ VỰNG 47 ===
+
+Từ vựng: ひつようにおうじて
+
+Cách đọc: hitsuyou ni oujite
+
+Nghĩa: Tùy theo nhu cầu, khi cần thiết
+
+
+
+=== TỪ VỰNG 48 ===
+
+Từ vựng: デモ
+
+=== TỪ VỰNG 49 ===
+
+Từ vựng: ツール
+
+Cách đọc: tsuuru
+
+Nghĩa: Công cụ (tool)
+
+
+
+=== TỪ VỰNG 50 ===
+
+Từ vựng: かくのう
+
+Cách đọc: kakunou
+
+Nghĩa: Lưu trữ, cất giữ dữ liệu (store)
