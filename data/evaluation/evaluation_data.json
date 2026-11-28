@@ -1,0 +1,507 @@
+
+[
+    {
+        "category": "Chào hỏi",
+        "question": "こんにちは có nghĩa là gì?",
+        "reference": "こんにちは (Konnichiwa) có nghĩa là xin chào hoặc chào buổi chiều. Đây là cách chào thông dụng trong tiếng Nhật."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Buổi sáng người Nhật thường chào nhau như thế nào?",
+        "reference": "Người Nhật thường sử dụng おはようございます (Ohayou gozaimasu) để chào buổi sáng một cách lịch sự. Với bạn bè thân thiết có thể nói おはよう (Ohayou)."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Hãy dạy tôi cách nói lời tạm biệt bằng tiếng Nhật.",
+        "reference": "さようなら (Sayounara) có nghĩa là tạm biệt. Ngoài ra, またね (Mata ne) được dùng khi tạm biệt bạn bè với nghĩa hẹn gặp lại."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Khi gặp người Nhật lần đầu tiên, tôi nên nói gì?",
+        "reference": "Bạn có thể nói はじめまして (Hajimemashite), nghĩa là rất vui được gặp bạn lần đầu. Sau đó nói よろしくお願いします (Yoroshiku onegaishimasu) để thể hiện sự lịch sự."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Cảm ơn trong tiếng Nhật nói như thế nào?",
+        "reference": "ありがとう (Arigatou) có nghĩa là cảm ơn. ありがとうございます (Arigatou gozaimasu) là cách nói lịch sự hơn."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Nếu muốn xin lỗi một cách lịch sự bằng tiếng Nhật thì nói thế nào?",
+        "reference": "すみません (Sumimasen) có nghĩa là xin lỗi hoặc làm phiền. 申し訳ありません (Moushiwake arimasen) là cách xin lỗi trang trọng hơn."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Hãy giới thiệu cách hỏi tên của một người bằng tiếng Nhật.",
+        "reference": "Bạn có thể hỏi お名前は何ですか (Onamae wa nan desu ka), nghĩa là tên của bạn là gì? Đây là cách hỏi lịch sự."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Tôi muốn nói tôi là sinh viên bằng tiếng Nhật.",
+        "reference": "私は学生です (Watashi wa gakusei desu) có nghĩa là tôi là sinh viên. 私は (Watashi wa) nghĩa là tôi, 学生 (Gakusei) nghĩa là sinh viên."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Người Nhật nói chúc ngủ ngon như thế nào?",
+        "reference": "おやすみなさい (Oyasuminasai) có nghĩa là chúc ngủ ngon. Với người thân hoặc bạn bè có thể nói おやすみ (Oyasumi)."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Hãy hướng dẫn tôi cách trả lời khi ai đó nói ありがとう.",
+        "reference": "Khi ai đó nói ありがとう (Arigatou), bạn có thể trả lời どういたしまして (Dou itashimashite), nghĩa là không có gì. Trong giao tiếp tự nhiên cũng có thể dùng いえいえ (Ie ie)."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Chúc mừng trong tiếng Nhật nói như thế nào?",
+        "reference": "おめでとうございます (Omedetou gozaimasu) có nghĩa là xin chúc mừng. Đây là cách nói lịch sự."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Khi muốn hỏi một người có khỏe không bằng tiếng Nhật thì nói gì?",
+        "reference": "お元気ですか (Ogenki desu ka) có nghĩa là bạn có khỏe không? Đây là câu hỏi thường dùng khi hỏi thăm sức khỏe."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Tôi muốn nói rất vui được làm quen với bạn bằng tiếng Nhật.",
+        "reference": "よろしくお願いします (Yoroshiku onegaishimasu) được sử dụng khi làm quen, thể hiện mong muốn được giúp đỡ hoặc hợp tác trong tương lai."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Từ はい và いいえ có nghĩa là gì?",
+        "reference": "はい (Hai) có nghĩa là vâng hoặc đúng. いいえ (Iie) có nghĩa là không."
+    },
+    {
+        "category": "Chào hỏi",
+        "question": "Hãy hướng dẫn cách nói xin phép bằng tiếng Nhật.",
+        "reference": "失礼します (Shitsurei shimasu) có nghĩa là xin phép hoặc thất lễ. Câu này thường dùng khi vào phòng, ra về hoặc bắt đầu một hành động cần sự lịch sự."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn hỏi nhà ga ở đâu bằng tiếng Nhật.",
+        "reference": "駅はどこですか (Eki wa doko desu ka) có nghĩa là nhà ga ở đâu? 駅 (Eki) nghĩa là nhà ga, どこ (Doko) nghĩa là ở đâu."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy đóng vai nhân viên cửa hàng và hỏi tôi muốn mua gì bằng tiếng Nhật.",
+        "reference": "いらっしゃいませ。何をお探しですか (Irasshaimase. Nani o osagashi desu ka). Nghĩa là xin chào quý khách. Quý khách đang tìm gì ạ?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn gọi một ly nước bằng tiếng Nhật.",
+        "reference": "水を一杯ください (Mizu o ippai kudasai) có nghĩa là cho tôi một ly nước. 水 (Mizu) là nước, 一杯 (Ippai) là một ly, ください (Kudasai) là xin hãy cho."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Làm thế nào để hỏi giá tiền của một món đồ bằng tiếng Nhật?",
+        "reference": "これはいくらですか (Kore wa ikura desu ka) có nghĩa là cái này bao nhiêu tiền? Đây là cách hỏi giá thông dụng."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói món ăn này rất ngon bằng tiếng Nhật.",
+        "reference": "この料理はとてもおいしいです (Kono ryouri wa totemo oishii desu) có nghĩa là món ăn này rất ngon."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hỏi tôi hôm nay thời tiết như thế nào bằng tiếng Nhật.",
+        "reference": "今日は天気がどうですか (Kyou wa tenki ga dou desu ka) có nghĩa là hôm nay thời tiết như thế nào?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói tôi không hiểu tiếng Nhật.",
+        "reference": "日本語が分かりません (Nihongo ga wakarimasen) có nghĩa là tôi không hiểu tiếng Nhật. 分かりません là thể phủ định lịch sự của 分かります."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hướng dẫn cách hỏi đường đến bệnh viện.",
+        "reference": "病院へはどう行けばいいですか (Byouin e wa dou ikeba ii desu ka) có nghĩa là làm thế nào để đi đến bệnh viện?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn đặt một bàn cho hai người tại nhà hàng.",
+        "reference": "二人分の席を予約したいです (Futari bun no seki o yoyaku shitai desu) có nghĩa là tôi muốn đặt chỗ cho hai người."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hỏi tôi muốn uống cà phê hay trà bằng tiếng Nhật.",
+        "reference": "コーヒーとお茶のどちらがいいですか (Koohii to ocha no dochira ga ii desu ka) có nghĩa là bạn thích cà phê hay trà?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói tôi đang đi học bằng tiếng Nhật.",
+        "reference": "学校へ行っています (Gakkou e itte imasu) có nghĩa là tôi đang đi học hoặc thường xuyên đến trường, tùy ngữ cảnh."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hỏi tôi cuối tuần này có kế hoạch gì không bằng tiếng Nhật.",
+        "reference": "今週末、何か予定がありますか (Konshuumatsu, nanika yotei ga arimasu ka) có nghĩa là cuối tuần này bạn có kế hoạch gì không?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn mua vé tàu đến Tokyo.",
+        "reference": "東京までの切符を一枚ください (Toukyou made no kippu o ichimai kudasai) có nghĩa là cho tôi một vé tàu đến Tokyo."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hướng dẫn tôi hỏi nhà vệ sinh ở đâu.",
+        "reference": "トイレはどこですか (Toire wa doko desu ka) có nghĩa là nhà vệ sinh ở đâu? Đây là câu hỏi đơn giản và thông dụng."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói hôm nay tôi rất bận bằng tiếng Nhật.",
+        "reference": "今日はとても忙しいです (Kyou wa totemo isogashii desu) có nghĩa là hôm nay tôi rất bận."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hỏi tôi đang làm nghề gì bằng tiếng Nhật.",
+        "reference": "お仕事は何ですか (Oshigoto wa nan desu ka) có nghĩa là công việc của bạn là gì? Đây là cách hỏi lịch sự."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nhờ người khác nói chậm lại bằng tiếng Nhật.",
+        "reference": "もう少しゆっくり話してください (Mou sukoshi yukkuri hanashite kudasai) có nghĩa là xin hãy nói chậm hơn một chút."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói hôm qua tôi đã đi siêu thị.",
+        "reference": "昨日、スーパーへ行きました (Kinou, suupaa e ikimashita) có nghĩa là hôm qua tôi đã đi siêu thị."
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Hãy hỏi tôi thích món ăn Nhật Bản nào bằng tiếng Nhật.",
+        "reference": "日本料理の中で何が一番好きですか (Nihon ryouri no naka de nani ga ichiban suki desu ka) có nghĩa là trong các món ăn Nhật Bản, bạn thích món nào nhất?"
+    },
+    {
+        "category": "Giao tiếp",
+        "question": "Tôi muốn nói tôi muốn học tiếng Nhật mỗi ngày.",
+        "reference": "毎日日本語を勉強したいです (Mainichi nihongo o benkyou shitai desu) có nghĩa là tôi muốn học tiếng Nhật mỗi ngày."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cách sử dụng trợ từ は trong tiếng Nhật.",
+        "reference": "は (Wa) là trợ từ đánh dấu chủ đề của câu. Ví dụ: 私は学生です (Watashi wa gakusei desu), nghĩa là tôi là sinh viên."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Trợ từ が khác は như thế nào?",
+        "reference": "は dùng để đánh dấu chủ đề, còn が thường đánh dấu chủ ngữ hoặc nhấn mạnh thông tin mới. Cách sử dụng phụ thuộc vào ngữ cảnh."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Cấu trúc ～たいです được dùng như thế nào?",
+        "reference": "～たいです diễn tả mong muốn thực hiện một hành động. Ví dụ: 日本へ行きたいです (Nihon e ikitai desu), nghĩa là tôi muốn đi Nhật."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cách chia động từ sang thể て.",
+        "reference": "Thể て được tạo bằng cách biến đổi đuôi động từ theo từng nhóm. Ví dụ: 食べる thành 食べて, 書く thành 書いて, 飲む thành 飲んで."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Cấu trúc ～てもいいです có nghĩa gì?",
+        "reference": "～てもいいです dùng để xin phép hoặc diễn tả sự cho phép làm một việc. Ví dụ: 入ってもいいですか (Haitte mo ii desu ka), nghĩa là tôi vào được không?"
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cấu trúc ～なければなりません.",
+        "reference": "～なければなりません diễn tả sự bắt buộc phải làm điều gì đó. Ví dụ: 勉強しなければなりません, nghĩa là phải học."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Thể phủ định của động từ 食べます là gì?",
+        "reference": "Thể phủ định lịch sự của 食べます là 食べません (Tabemasen), có nghĩa là không ăn."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Cấu trúc ～ことができます dùng để diễn tả điều gì?",
+        "reference": "～ことができます diễn tả khả năng có thể thực hiện một hành động. Ví dụ: 日本語を話すことができます, nghĩa là tôi có thể nói tiếng Nhật."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cách dùng trợ từ に trong câu chỉ thời gian.",
+        "reference": "に được dùng để chỉ thời điểm cụ thể khi một hành động diễn ra. Ví dụ: 7時に起きます (Shichi ji ni okimasu), nghĩa là tôi thức dậy lúc 7 giờ."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Phân biệt から và まで.",
+        "reference": "から biểu thị điểm bắt đầu, còn まで biểu thị điểm kết thúc. Ví dụ: 9時から5時まで nghĩa là từ 9 giờ đến 5 giờ."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Cấu trúc ～と思います có nghĩa gì?",
+        "reference": "～と思います dùng để diễn tả suy nghĩ hoặc ý kiến của người nói. Ví dụ: これはいいと思います, nghĩa là tôi nghĩ cái này tốt."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Khi nào sử dụng động từ thể ない?",
+        "reference": "Thể ない là thể phủ định thông thường của động từ, dùng để diễn tả không thực hiện một hành động. Ví dụ: 食べない (Tabenai) nghĩa là không ăn."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cấu trúc ～たことがあります.",
+        "reference": "～たことがあります diễn tả kinh nghiệm đã từng làm một việc trong quá khứ. Ví dụ: 日本へ行ったことがあります, nghĩa là tôi đã từng đến Nhật."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Cấu trúc ～ながら được sử dụng như thế nào?",
+        "reference": "～ながら diễn tả hai hành động xảy ra đồng thời. Ví dụ: 音楽を聞きながら勉強します, nghĩa là tôi vừa nghe nhạc vừa học."
+    },
+    {
+        "category": "Ngữ pháp",
+        "question": "Giải thích cách sử dụng ～でしょう.",
+        "reference": "～でしょう được dùng để diễn tả sự phỏng đoán hoặc xác nhận nhẹ nhàng. Ví dụ: 明日は雨でしょう, nghĩa là ngày mai có lẽ trời sẽ mưa."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 図書館 có nghĩa là gì? Cho tôi Romaji.",
+        "reference": "図書館 (としょかん, Toshokan) có nghĩa là thư viện."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 友達 nghĩa là gì và đọc như thế nào?",
+        "reference": "友達 (ともだち, Tomodachi) có nghĩa là bạn bè hoặc người bạn."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Hãy dạy tôi 3 từ tiếng Nhật về gia đình.",
+        "reference": "父 (ちち, Chichi) nghĩa là bố; 母 (はは, Haha) nghĩa là mẹ; 兄 (あに, Ani) nghĩa là anh trai. Đây là cách gọi thành viên gia đình mình khi nói với người khác."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 病院 trong tiếng Nhật có nghĩa là gì?",
+        "reference": "病院 (びょういん, Byouin) có nghĩa là bệnh viện."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 先生 có nghĩa là gì?",
+        "reference": "先生 (せんせい, Sensei) có nghĩa là giáo viên hoặc thầy cô. Từ này cũng được dùng để gọi bác sĩ hoặc người có chuyên môn trong một số ngữ cảnh."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 電車 nghĩa là gì? Cho ví dụ.",
+        "reference": "電車 (でんしゃ, Densha) có nghĩa là tàu điện. Ví dụ: 電車で学校へ行きます, nghĩa là tôi đi đến trường bằng tàu điện."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Hãy cung cấp 3 từ tiếng Nhật về đồ ăn.",
+        "reference": "ご飯 (Gohan) nghĩa là cơm; 肉 (Niku) nghĩa là thịt; 魚 (Sakana) nghĩa là cá."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 時間 có nghĩa là gì?",
+        "reference": "時間 (じかん, Jikan) có nghĩa là thời gian hoặc khoảng thời gian."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 会社員 được hiểu như thế nào?",
+        "reference": "会社員 (かいしゃいん, Kaishain) có nghĩa là nhân viên công ty."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 新しい có nghĩa là gì? Cho một câu ví dụ.",
+        "reference": "新しい (あたらしい, Atarashii) có nghĩa là mới. Ví dụ: 新しい本を買いました, nghĩa là tôi đã mua một quyển sách mới."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 楽しい nghĩa là gì?",
+        "reference": "楽しい (たのしい, Tanoshii) có nghĩa là vui vẻ hoặc thú vị."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Hãy cho tôi 3 từ tiếng Nhật liên quan đến trường học.",
+        "reference": "学校 (Gakkou) nghĩa là trường học; 教室 (Kyoushitsu) nghĩa là lớp học; 学生 (Gakusei) nghĩa là học sinh hoặc sinh viên."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 旅行 có nghĩa là gì?",
+        "reference": "旅行 (りょこう, Ryokou) có nghĩa là chuyến du lịch hoặc việc đi du lịch."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 高い có những nghĩa nào?",
+        "reference": "高い (たかい, Takai) có thể có nghĩa là cao hoặc đắt tiền tùy theo ngữ cảnh. Ví dụ: 背が高い nghĩa là cao, còn 値段が高い nghĩa là giá đắt."
+    },
+    {
+        "category": "Từ vựng",
+        "question": "Từ 大切 có nghĩa là gì?",
+        "reference": "大切 (たいせつ, Taisetsu) có nghĩa là quan trọng hoặc quý giá."
+    },
+
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu 私は学生です có đúng ngữ pháp không? Giải thích.",
+        "reference": "Câu 私は学生です (Watashi wa gakusei desu) đúng ngữ pháp, nghĩa là tôi là sinh viên. は đánh dấu chủ đề và です kết thúc câu lịch sự."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Tôi viết 私は日本行きます. Hãy sửa lại câu này.",
+        "reference": "Câu đúng là 私は日本へ行きます hoặc 私は日本に行きます. Nghĩa là tôi đi Nhật. Trợ từ へ hoặc に được sử dụng để chỉ hướng hoặc điểm đến."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu 私は水を飲みます có đúng không?",
+        "reference": "Câu 私は水を飲みます (Watashi wa mizu o nomimasu) đúng ngữ pháp, có nghĩa là tôi uống nước. Trợ từ を đánh dấu tân ngữ."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Hãy sửa lỗi trong câu 私は学校に行くました.",
+        "reference": "Câu đúng là 私は学校に行きました (Watashi wa gakkou ni ikimashita), nghĩa là tôi đã đi đến trường. Không kết hợp 行く với ました vì phải chia động từ sang thể quá khứ lịch sự."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu 彼は日本語を話します có đúng ngữ pháp không?",
+        "reference": "Câu 彼は日本語を話します (Kare wa nihongo o hanashimasu) đúng ngữ pháp, nghĩa là anh ấy nói tiếng Nhật."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Tôi viết câu 昨日学校へ行きます. Câu này có vấn đề gì?",
+        "reference": "Nếu muốn diễn tả hành động đã xảy ra hôm qua, nên sửa thành 昨日学校へ行きました (Kinou gakkou e ikimashita), nghĩa là hôm qua tôi đã đi học."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu これは私の本です có đúng không? Phân tích.",
+        "reference": "Câu これは私の本です (Kore wa watashi no hon desu) đúng ngữ pháp, nghĩa là đây là sách của tôi. の biểu thị quan hệ sở hữu."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Hãy kiểm tra câu 私はりんごが食べます.",
+        "reference": "Trong cách diễn đạt cơ bản, nên sửa thành 私はりんごを食べます (Watashi wa ringo o tabemasu), nghĩa là tôi ăn táo. を đánh dấu tân ngữ của động từ 食べます."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu この本はおもしろいです có đúng ngữ pháp không?",
+        "reference": "Câu この本はおもしろいです (Kono hon wa omoshiroi desu) đúng ngữ pháp, nghĩa là quyển sách này thú vị. おもしろい là tính từ đuôi い."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Tôi viết câu 私は学生じゃありませんでした. Câu này có đúng không?",
+        "reference": "Câu 私は学生じゃありませんでした đúng ngữ pháp, là dạng phủ định quá khứ lịch sự của danh từ 学生, có nghĩa là trước đây tôi không phải là sinh viên."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Hãy sửa câu 彼女は毎日学校へ行きませんでした nếu tôi muốn nói cô ấy đi học mỗi ngày.",
+        "reference": "Câu phù hợp là 彼女は毎日学校へ行きます (Kanojo wa mainichi gakkou e ikimasu), nghĩa là cô ấy đi học mỗi ngày."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu 私は日本語を勉強するです có đúng không?",
+        "reference": "Câu lịch sự đúng là 私は日本語を勉強します (Watashi wa nihongo o benkyou shimasu), nghĩa là tôi học tiếng Nhật. Không dùng する trực tiếp trước です trong cấu trúc này."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Tôi viết câu 今日は暑いでした. Hãy sửa giúp tôi.",
+        "reference": "Câu đúng là 今日は暑かったです (Kyou wa atsukatta desu), nghĩa là hôm nay trời đã nóng. Tính từ đuôi い chuyển sang quá khứ bằng cách đổi い thành かった."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Câu 毎朝コーヒーを飲みます có đúng ngữ pháp không?",
+        "reference": "Câu 毎朝コーヒーを飲みます (Maiasa koohii o nomimasu) đúng ngữ pháp, nghĩa là mỗi sáng tôi uống cà phê."
+    },
+    {
+        "category": "Sửa lỗi",
+        "question": "Hãy sửa câu 私は昨日映画を見ます nếu muốn nói tôi đã xem phim hôm qua.",
+        "reference": "Câu đúng là 私は昨日映画を見ました (Watashi wa kinou eiga o mimashita), nghĩa là hôm qua tôi đã xem phim. 見ました là thể quá khứ lịch sự của 見ます."
+    },
+
+
+
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói こんにちは. Hãy trả lời như một người Nhật trong hội thoại.",
+        "reference": "こんにちは。お元気ですか (Konnichiwa. Ogenki desu ka). Nghĩa là xin chào, bạn có khỏe không?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi muốn luyện hội thoại tại quán cà phê. Hãy đóng vai nhân viên và hỏi tôi muốn gọi món gì.",
+        "reference": "いらっしゃいませ。ご注文は何になさいますか (Irasshaimase. Go-chuumon wa nani ni nasaimasu ka). Nghĩa là xin chào quý khách, quý khách muốn gọi món gì ạ?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 日本語を勉強しています. Hãy tiếp tục hội thoại bằng tiếng Nhật và hỏi tôi một câu.",
+        "reference": "そうですか。日本語はどのくらい勉強していますか (Sou desu ka. Nihongo wa dono kurai benkyou shite imasu ka). Nghĩa là vậy à, bạn đã học tiếng Nhật được bao lâu rồi?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi muốn mua một chiếc áo tại cửa hàng. Hãy đóng vai người bán hàng.",
+        "reference": "いらっしゃいませ。どのような服をお探しですか (Irasshaimase. Dono you na fuku o osagashi desu ka). Nghĩa là xin chào quý khách, quý khách đang tìm loại quần áo nào ạ?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói コーヒーをください. Hãy tiếp tục hội thoại trong quán cà phê.",
+        "reference": "かしこまりました。ホットコーヒーとアイスコーヒー、どちらになさいますか (Kashikomarimashita. Hotto koohii to aisu koohii, dochira ni nasaimasu ka). Nghĩa là vâng ạ, quý khách muốn cà phê nóng hay lạnh?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai bạn Nhật và hỏi tôi sở thích của tôi.",
+        "reference": "趣味は何ですか (Shumi wa nan desu ka). Nghĩa là sở thích của bạn là gì?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 私はベトナム人です. Hãy hỏi tiếp tôi đến từ thành phố nào.",
+        "reference": "そうですか。ベトナムのどこから来ましたか (Sou desu ka. Betonamu no doko kara kimashita ka). Nghĩa là vậy à, bạn đến từ đâu ở Việt Nam?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai nhân viên nhà hàng và hỏi tôi muốn ăn gì.",
+        "reference": "いらっしゃいませ。何を召し上がりますか (Irasshaimase. Nani o meshiagarimasu ka). Nghĩa là xin chào quý khách, quý khách muốn dùng món gì ạ?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 昨日映画を見ました. Hãy hỏi tôi bộ phim đó như thế nào.",
+        "reference": "そうですか。その映画はどうでしたか (Sou desu ka. Sono eiga wa dou deshita ka). Nghĩa là vậy à, bộ phim đó thế nào?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi muốn luyện hội thoại khi gặp bạn mới ở trường đại học.",
+        "reference": "こんにちは。何年生ですか (Konnichiwa. Nannen sei desu ka). Nghĩa là xin chào, bạn là sinh viên năm mấy?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 日本へ行きたいです. Hãy hỏi tôi muốn đến Nhật để làm gì.",
+        "reference": "いいですね。日本へ行って何をしたいですか (Ii desu ne. Nihon e itte nani o shitai desu ka). Nghĩa là hay đấy, bạn muốn làm gì khi đến Nhật?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai nhân viên khách sạn và hỏi tôi đã đặt phòng chưa.",
+        "reference": "いらっしゃいませ。ご予約はされていますか (Irasshaimase. Goyoyaku wa sarete imasu ka). Nghĩa là xin chào quý khách, quý khách đã đặt phòng trước chưa ạ?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói お腹がすきました. Hãy hỏi tôi muốn ăn gì.",
+        "reference": "そうですか。何を食べたいですか (Sou desu ka. Nani o tabetai desu ka). Nghĩa là vậy à, bạn muốn ăn gì?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai người bạn Nhật và rủ tôi đi xem phim.",
+        "reference": "今週末、一緒に映画を見に行きませんか (Konshuumatsu, issho ni eiga o mi ni ikimasen ka). Nghĩa là cuối tuần này chúng ta cùng đi xem phim nhé?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 日本語が難しいです. Hãy động viên tôi bằng tiếng Nhật.",
+        "reference": "大丈夫ですよ。毎日練習すれば、きっと上手になります (Daijoubu desu yo. Mainichi renshuu sureba, kitto jouzu ni narimasu). Nghĩa là không sao đâu, nếu luyện tập mỗi ngày bạn chắc chắn sẽ giỏi hơn."
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 明日学校へ行きます. Hãy hỏi tôi sẽ đi bằng phương tiện gì.",
+        "reference": "そうですか。何で学校へ行きますか (Sou desu ka. Nande gakkou e ikimasu ka). Nghĩa là vậy à, bạn sẽ đến trường bằng phương tiện gì?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai nhân viên cửa hàng tiện lợi và hỏi tôi có cần túi không.",
+        "reference": "袋はご利用になりますか (Fukuro wa goriyou ni narimasu ka). Nghĩa là quý khách có cần sử dụng túi không ạ?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 週末は家で休みます. Hãy hỏi tôi thường làm gì ở nhà.",
+        "reference": "そうですか。家では普段何をしていますか (Sou desu ka. Ie de wa fudan nani o shite imasu ka). Nghĩa là vậy à, bình thường bạn làm gì ở nhà?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Hãy đóng vai người Nhật và hỏi tôi đã ăn tối chưa.",
+        "reference": "もう晩ご飯を食べましたか (Mou bangohan o tabemashita ka). Nghĩa là bạn đã ăn tối chưa?"
+    },
+    {
+        "category": "Hội thoại",
+        "question": "Tôi nói 将来、日本で働きたいです. Hãy hỏi tôi muốn làm công việc gì ở Nhật.",
+        "reference": "そうですか。日本でどんな仕事をしたいですか (Sou desu ka. Nihon de donna shigoto o shitai desu ka). Nghĩa là vậy à, bạn muốn làm công việc gì ở Nhật?"
+    }
+]
